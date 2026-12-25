@@ -2,9 +2,11 @@
 
 Static site on GitHub Pages. Plain HTML, CSS and JavaScript with no build step or dependencies. Keep it that way.
 
+Live at https://shaqjuschillin.github.io/shaqportfolio/ from the `ShaqJusChillin/shaqportfolio` repository. The repository was renamed from `Shaq`, so the old address https://shaqjuschillin.github.io/Shaq/ is out of date. Use the new one everywhere.
+
 ## Files
 - `index.html` home, `about.html`, `projects.html`, `contact.html`
-- `Shaq_Portfolio.html` redirects to the home page. Its address is printed on resumes, so do not delete it.
+- `Shaq_Portfolio.html` redirects to the home page. It was the original home page, so keep it for old links.
 - `resume.pdf` is linked from every page. Replace the file, never rename it.
 - `images/line-*.webp` are white-on-transparent versions of the AutoCAD drawings for the home page.
 
