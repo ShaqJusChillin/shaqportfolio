@@ -1,47 +1,80 @@
 <!doctype html>
+<html lang="en-CA">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SHAQ's Portfolio</title>
-  <link href="style.css" rel='stylesheet'>
-  </head>
-  <header>
-  <div class="container-fluid p-5 bg-primary text-white text-center">
-  <h1 style="text-align:center;">The Dragon Emperor's Portfolio <img src="https://i.pinimg.com/custom_covers/222x/844143592594293864_1503972477.jpg" alt="Dragon Emperor" width=3% height=3%></h1>
-
-  </div>
-  <nav>
-  <div class="topnav">
-    <a href="Shaq_Portfolio.html">Home</a>
-    <a href="about.html">About</a>
-    <a href="index.html">Projects</a>
-    <a target="_blank" href="SHresume.pdf">Resume</a>
-    <a href="contact.html">Contact</a>
-  </div>
-  </nav>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shaquain Hazell, Computer Engineering Technology</title>
+  <meta name="description" content="Portfolio of Shaquain Hazell: Android apps, Raspberry Pi hardware, embedded projects and AutoCAD drawings.">
+  <meta property="og:title" content="Shaquain Hazell, Computer Engineering Technology">
+  <meta property="og:description" content="Portfolio of Shaquain Hazell: Android apps, Raspberry Pi hardware, embedded projects and AutoCAD drawings.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://shaqjuschillin.github.io/Shaq/images/share.png">
+  <meta name="theme-color" content="#12473b">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/overpass-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="site-name" href="index.html">Shaquain Hazell</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="resume.pdf">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
   </header>
-  <body>
-    <br>
-  <table>
-  <tr>
-    <td><h3>Construction Project 2023</h3><br><a target="_blank" href="Bench Drawing.jpg"><img src="Bench Drawing.jpg" width=90% height=115%></a><br><p>This is a drawing done on AutoCAD of the Construction project my class had to create for the school. It illustrates the finish look of the product that is made with concrete</p></td>
-    <td><h3>Furniture Project 2023</h3><br><a target="_blank" href="CupBoard Drawing-.jpg"><img src="CupBoard Drawing-.jpg" width=80% height=110%></a><br><p>A drawing done on AutoCAD that illustrates the finish look of the Furniture project my class had to make. it is a wooden cupboard with 3 shelves and a hidden compartment for teachers to use. It took approximately 3 weeks to build during the easter holiday</p></td>
-    <td><h3>Door Design Project 2023</h3><br><a target="_blank" href="Design door 1.jpg"><img src="Design door 1.jpg" width=93% height=115%></a><br><p>Image illustrating a door design created on AutoCAD for an assignment. it is a Panel door with a hatching style that looks like blocks.</p></td>
-  </tr>
-  <tr>
-    <td><h3>Desk Organizer</h3><br><a target="_blank" href="Pictorial of Desk Organizer 2.0.jpg"><img src="Pictorial of Desk Organizer 2.0.jpg" width=90% height=115%></a><br>
-      <p>For Technical Drawing School Based Assessment (SBA), everyone had to create their own design of a desk organizer. My desk organizer is made with soft wood and has 4 drawers and an open compartment at the top.</p></td>
-    <td><h3>NLE</h3><br><a target="_blank" href="NLE Choppa.jpg"><img src="NLE Choppa.jpg" width=70% height=80%></a><br><p>I was inspired to drawing this when I saw NLE's album cover from "From Dark To Light".</p></td>
-    <td><h3>Door Design Project 2023</h3><br><a target="_blank" href="Design door 2-.jpg"><img src="Design door 2-.jpg" width=90% height=115%></a><br><p>Image illustrating a door design created on AutoCAD for an assignment. it is a Glass panel double door.</p></td>
-  </tr>
-  <tr>
-  <td><h3>Red Hood</h3><br><a target="_blank" href="Red Hood (Jason Todd).jpg"><img src="Red Hood (Jason Todd).jpg" width=80% height=100%></a><br>
-  <p>Jason Todd also known as Red Hood is Batman's former sidekick and former Robin</p></td>
-  <td><h3>Robin</h3><br><a target="_blank" href="Robin (Damian Wayne).jpg"><img src="Robin (Damian Wayne).jpg" width=70% height=70%></a>
-    <p>Damian Wayne is Bruce Wayne's son who is the current Robin</p></td>
-  <td><h3>Huga & Hikaru</h3><a target="_blank" href="Huga.jpg"><img src="Huga.jpg" width=80% height=130%></a>
-    <p>The two protagonist from Beyblade Burst Surge.</p></td>
-  </tr>
-</table>
+  <main id="main">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>I'm Shaquain. I build things that sense, count and move.</h1>
+        <p>I finished my Computer Engineering Technology coursework at Humber Polytechnic in December 2026. My work covers Android apps, Raspberry Pi hardware and the networks and computers behind them. Before any of that, I learned to draw things to scale.</p>
+      </div>
+      <ul class="lineup" aria-label="My AutoCAD drawings from high school">
+        <li class="d-cupboard"><a href="projects.html#cupboard"><img src="images/line-cupboard.webp" width="482" height="1100" alt=""><span>Cupboard</span></a></li>
+        <li class="d-desk-organizer"><a href="projects.html#desk-organizer"><img src="images/line-desk-organizer.webp" width="1079" height="1100" alt=""><span>Desk organizer</span></a></li>
+        <li class="d-bench"><a href="projects.html#bench"><img src="images/line-bench.webp" width="1100" height="697" alt=""><span>Concrete bench</span></a></li>
+        <li class="d-panel-door"><a href="projects.html#panel-door"><img src="images/line-panel-door.webp" width="336" height="1100" alt=""><span>Panel door</span></a></li>
+        <li class="d-glass-door"><a href="projects.html#glass-door"><img src="images/line-glass-door.webp" width="604" height="1100" alt=""><span>Glass double door</span></a></li>
+      </ul>
+      <dl class="title-block">
+        <div><dt>Name</dt><dd>Shaquain Hazell</dd></div>
+        <div><dt>Institute</dt><dd>Humber Polytechnic</dd></div>
+        <div><dt>Subject</dt><dd>Computer Engineering Technology</dd></div>
+        <div><dt>Recent role</dt><dd>Desktop Support Analyst co-op, S&amp;C Electric Canada</dd></div>
+      </dl>
+    </section>
+
+    <section class="band">
+      <h2>Recent projects</h2>
+      <article class="feature">
+        <h3><a href="projects.html#sisms">Smart Inventory and Storage Monitoring System</a></h3>
+        <p>My capstone, built with three teammates. Raspberry Pi sensors watch a storage area, and an Android app shows stock levels, temperature and an activity log. We set up closed testing on Google Play with 20 testers.</p>
+      </article>
+      <div class="pair">
+        <article>
+          <h3><a href="projects.html#parking">Parking Distance Assistant</a></h3>
+          <p>A Raspberry Pi and a time-of-flight sensor that tell a driver to continue, slow down or stop. I designed the circuit board and the enclosure.</p>
+        </article>
+        <article>
+          <h3><a href="projects.html#skidster">Electric Skidster</a></h3>
+          <p>A small vehicle controller running FreeRTOS on an RP2040. It can record a drive and play it back on its own.</p>
+        </article>
+      </div>
+      <p class="more"><a href="projects.html">See all projects and drawings</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Shaquain Hazell, Brampton, Ontario.</p>
+    <ul>
+      <li><a href="mailto:shaquainhazell@gmail.com">Email</a></li>
+      <li><a href="https://github.com/ShaqJusChillin">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/shaquain-l-hazell-8144b3238">LinkedIn</a></li>
+    </ul>
+  </footer>
 </body>
 </html>

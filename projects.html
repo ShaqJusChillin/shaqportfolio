@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects by Shaquain Hazell</title>
+  <meta name="description" content="Android, Raspberry Pi and FreeRTOS projects, AutoCAD drawings and pencil sketches by Shaquain Hazell.">
+  <meta property="og:title" content="Projects by Shaquain Hazell">
+  <meta property="og:description" content="Android, Raspberry Pi and FreeRTOS projects, AutoCAD drawings and pencil sketches by Shaquain Hazell.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://shaqjuschillin.github.io/Shaq/images/share.png">
+  <meta name="theme-color" content="#12473b">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/overpass-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="site-name" href="index.html">Shaquain Hazell</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html" aria-current="page">Projects</a></li>
+        <li><a href="resume.pdf">Resume</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main" class="band">
+    <h1>Projects</h1>
+    <section aria-label="Engineering projects">
+      <article class="project" id="sisms">
+        <div class="prose">
+          <h3>Smart Inventory and Storage Monitoring System</h3>
+          <p class="lead">An Android app and a Raspberry Pi that keep track of stock, conditions and access in a storage area.</p>
+          <p>The Pi reads distance and temperature sensors and an RFID reader, then sends the data to Firebase. The app shows inventory, low-stock alerts, room conditions and an activity log, and it handles the phone going offline and reconnecting.</p>
+          <p>I worked on it in a team of four. We set up closed testing on Google Play with 20 testers.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Type</dt><dd>Capstone, 2026</dd></div>
+          <div><dt>Software</dt><dd>Java, Android Studio, Firebase, Python</dd></div>
+          <div><dt>Hardware</dt><dd>Raspberry Pi, VL53L4CD, MCP9600, Qwiic Twist, Qwiic RFID</dd></div>
+        </dl>
+      </article>
+      <article class="project" id="parking">
+        <div class="prose">
+          <h3>Parking Distance Assistant</h3>
+          <p class="lead">A sensor that watches the gap in front of a car and tells the driver when to stop.</p>
+          <p>A time-of-flight sensor measures the distance and an LED matrix turns green, yellow or red. The code takes the median of the last three samples, so a single bad reading does not change the warning.</p>
+          <p>I designed the circuit board in KiCad, assembled it and built a laser-cut acrylic enclosure.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Type</dt><dd>Hardware course, 2026</dd></div>
+          <div><dt>Software</dt><dd>Python</dd></div>
+          <div><dt>Hardware</dt><dd>Raspberry Pi 4, VL53L4CD, Sense HAT, custom PCB</dd></div>
+        </dl>
+      </article>
+      <article class="project" id="skidster">
+        <div class="prose">
+          <h3>Electric Skidster</h3>
+          <p class="lead">Vehicle control software for a microcontroller that has to do several things at once.</p>
+          <p>A joystick drives the motor and steering and the board also runs an OLED screen, lights, a buzzer and a hazard switch. The work is split into FreeRTOS tasks that share data through queues and semaphores.</p>
+          <p>The autopilot saves a drive and replays it.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Type</dt><dd>Real-time systems course, 2026</dd></div>
+          <div><dt>Software</dt><dd>Arduino C++, FreeRTOS</dd></div>
+          <div><dt>Hardware</dt><dd>Cytron Maker Pi RP2040, DC motor, servo, OLED</dd></div>
+        </dl>
+      </article>
+      <article class="project" id="doorway">
+        <div class="prose">
+          <h3>Smart Doorway Visitor Counter</h3>
+          <p class="lead">A prototype that counts people through a doorway and takes a photo of each visitor.</p>
+          <p>Separate thresholds for detecting and releasing mean one person standing in the doorway is counted once. Every visit is written to a CSV log.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Type</dt><dd>Prototype</dd></div>
+          <div><dt>Software</dt><dd>Python</dd></div>
+          <div><dt>Hardware</dt><dd>Raspberry Pi, VL53L4CD, USB camera</dd></div>
+        </dl>
+      </article>
+      <article class="project" id="network">
+        <div class="prose">
+          <h3>Network programming in C</h3>
+          <p class="lead">Client and server programs that talk over TCP and UDP on Linux.</p>
+          <p>Covers socket communication, service-name lookup and running a service through systemd sockets.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Type</dt><dd>Coursework</dd></div>
+          <div><dt>Software</dt><dd>C, Linux, systemd</dd></div>
+        </dl>
+      </article>
+      <article class="project" id="ai-study">
+        <div class="prose">
+          <h3>How AI is changing IT jobs</h3>
+          <p class="lead">An independent study on what AI means for people working in IT.</p>
+          <p>I surveyed and spoke with people in the field, read recent research and presented the results to Humber faculty and students.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Type</dt><dd>Independent study, Feb to Apr 2025</dd></div>
+        </dl>
+      </article>
+    </section>
+    <section>
+      <h2>AutoCAD drawings</h2>
+      <p class="prose">Drawn for my school-based assessments at Berbice High School. Select a drawing to see it full size.</p>
+      <div class="sheets">
+        <figure id="desk-organizer">
+          <a href="images/desk-organizer.webp"><img src="images/desk-organizer.webp" width="1600" height="1236" loading="lazy" alt="Isometric drawing of a stepped desk organizer with open drawers"></a>
+          <figcaption><strong>Desk organizer, January 2023.</strong> My own design for the technical drawing assessment: softwood, four drawers and an open compartment on top.</figcaption>
+        </figure>
+        <figure id="cupboard">
+          <a href="images/cupboard.webp"><img src="images/cupboard.webp" width="1600" height="1236" loading="lazy" alt="Isometric drawing of a tall wooden cupboard"></a>
+          <figcaption><strong>Cupboard, February 2023.</strong> A wooden cupboard with three shelves and a hidden compartment for teachers. The class built it in about three weeks.</figcaption>
+        </figure>
+        <figure id="bench">
+          <a href="images/bench.webp"><img src="images/bench.webp" width="1600" height="1236" loading="lazy" alt="Isometric drawing of a concrete bench on a slab"></a>
+          <figcaption><strong>Concrete bench, September 2022.</strong> The finished look of the construction project my class made for the school.</figcaption>
+        </figure>
+        <figure id="panel-door">
+          <a href="images/panel-door.webp"><img src="images/panel-door.webp" width="1600" height="1236" loading="lazy" alt="Isometric drawing of an arched panel door with a block pattern"></a>
+          <figcaption><strong>Panel door, September 2022.</strong> An arched door with hatching that looks like blocks. This is the design I chose for the assignment.</figcaption>
+        </figure>
+        <figure id="glass-door">
+          <a href="images/glass-door.webp"><img src="images/glass-door.webp" width="1600" height="1236" loading="lazy" alt="Isometric drawing of a double door with glass panels"></a>
+          <figcaption><strong>Glass double door, September 2022.</strong> The alternative design for the same assignment.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section>
+      <h2>Sketchbook</h2>
+      <p class="prose">Fan art in pencil, for fun.</p>
+      <div class="sketches">
+        <figure id="red-hood">
+          <a href="images/red-hood.webp"><img src="images/red-hood.webp" width="1159" height="1500" loading="lazy" alt="Pencil drawing of Red Hood in a high-collared jacket"></a>
+          <figcaption><strong>Red Hood.</strong> Jason Todd, a former Robin.</figcaption>
+        </figure>
+        <figure id="robin">
+          <a href="images/robin.webp"><img src="images/robin.webp" width="1159" height="1500" loading="lazy" alt="Pencil drawing of Robin with arms crossed under a cape"></a>
+          <figcaption><strong>Robin.</strong> Damian Wayne, the son of Bruce Wayne.</figcaption>
+        </figure>
+        <figure id="hyuga-hikaru">
+          <a href="images/hyuga-hikaru.webp"><img src="images/hyuga-hikaru.webp" width="1159" height="1500" loading="lazy" alt="Pencil drawing of two Beyblade characters celebrating"></a>
+          <figcaption><strong>Hyuga and Hikaru.</strong> The two leads from Beyblade Burst Surge.</figcaption>
+        </figure>
+        <figure id="nle-choppa">
+          <a href="images/nle-choppa.webp"><img src="images/nle-choppa.webp" width="1500" height="1215" loading="lazy" alt="Pencil drawing of NLE Choppa sitting cross-legged"></a>
+          <figcaption><strong>NLE Choppa, November 2020.</strong> Inspired by the cover of From Dark to Light.</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>Shaquain Hazell, Brampton, Ontario.</p>
+    <ul>
+      <li><a href="mailto:shaquainhazell@gmail.com">Email</a></li>
+      <li><a href="https://github.com/ShaqJusChillin">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/shaquain-l-hazell-8144b3238">LinkedIn</a></li>
+    </ul>
+  </footer>
+</body>
+</html>
