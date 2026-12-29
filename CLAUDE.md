@@ -15,6 +15,9 @@ Live at https://shaqjuschillin.github.io/shaqportfolio/ from the `ShaqJusChillin
 - Use the CSS variables in `style.css`. Add no new colours or fonts without asking.
 - Host every image in `images/`. Do not link to images on other sites.
 - Resize images to 1600px or less and save as WebP. Give each one `width`, `height` and `alt`.
+- Project photos go in a `.photos` block inside the project. Remove location data first. Only use photos of other people if they agreed.
+- Videos are short, silent MP4 files under 1 MB with a WebP poster image.
+- Never publish lab reports or student IDs.
 - Write in first person, plain Canadian English, no em dashes.
 - Never invent project details, dates or results. Ask Shaquain.
 - Do not add a phone number or home address.

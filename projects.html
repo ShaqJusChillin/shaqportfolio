@@ -34,15 +34,38 @@
       <article class="project" id="sisms">
         <div class="prose">
           <h3>Smart Inventory and Storage Monitoring System</h3>
-          <p class="lead">An Android app and a Raspberry Pi that keep track of stock, conditions and access in a storage area.</p>
-          <p>The Pi reads distance and temperature sensors and an RFID reader, then sends the data to Firebase. The app shows inventory, low-stock alerts, room conditions and an activity log, and it handles the phone going offline and reconnecting.</p>
+          <p class="lead">A storage shelf that counts its own stock, checks who opens it and watches the temperature, then tells your phone.</p>
+          <p>Four sensors feed a Raspberry Pi, which sends live readings to Firebase and on to our Android app. The right RFID fob unlocks the shelf for 60 seconds. A wrong fob, or a temperature of 32 °C or more, sends an alert to the phone.</p>
+          <p>I set up the distance sensor that counts the items left on the shelf, worked on the Android app, ran the Google Play testing and designed the enclosure. Infrared would not read reliably through clear acrylic, so we cut a window for the sensor and added a matte card for it to aim at.</p>
           <p>I worked on it in a team of four. We set up closed testing on Google Play with 20 testers.</p>
         </div>
         <dl class="facts">
           <div><dt>Type</dt><dd>Capstone, 2026</dd></div>
           <div><dt>Software</dt><dd>Java, Android Studio, Firebase, Python</dd></div>
-          <div><dt>Hardware</dt><dd>Raspberry Pi, VL53L4CD, MCP9600, Qwiic Twist, Qwiic RFID</dd></div>
+          <div><dt>Hardware</dt><dd>Raspberry Pi 4, custom PCB, VL53L4CD, MCP9600, Qwiic Twist, Qwiic RFID</dd></div>
         </dl>
+        <div class="photos">
+          <figure class="wide">
+            <a href="images/sisms-shelf.webp"><img src="images/sisms-shelf.webp" width="1400" height="882" loading="lazy" alt="Clear acrylic shelf holding yellow model crates and barrels, with a Raspberry Pi and sensors in the end compartment"></a>
+            <figcaption>The finished shelf, with model crates and barrels as stock.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/sisms-showcase.webp"><img src="images/sisms-showcase.webp" width="1600" height="1187" loading="lazy" alt="Project poster on a table with the shelf, a phone and a laptop showing the Android app"></a>
+            <figcaption>Our table at the project showcase, with the app running on the laptop.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/sisms-case.webp"><img src="images/sisms-case.webp" width="1400" height="752" loading="lazy" alt="Front of the acrylic case with a dial lit blue and a black RFID reader"></a>
+            <figcaption>The dial that dims the light, beside the RFID reader.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/sisms-electronics.webp"><img src="images/sisms-electronics.webp" width="1400" height="1381" loading="lazy" alt="Top view of a Raspberry Pi with an LED board, wired to red sensor boards inside the case"></a>
+            <figcaption>The Raspberry Pi and sensors. My circuit board sits between the two green boards.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/sisms-first-case.webp"><img src="images/sisms-first-case.webp" width="1400" height="1125" loading="lazy" alt="A smaller acrylic case with a Raspberry Pi and four sensor boards"></a>
+            <figcaption>An earlier, smaller version of the case.</figcaption>
+          </figure>
+        </div>
       </article>
       <article class="project" id="parking">
         <div class="prose">
@@ -56,52 +79,115 @@
           <div><dt>Software</dt><dd>Python</dd></div>
           <div><dt>Hardware</dt><dd>Raspberry Pi 4, VL53L4CD, Sense HAT, custom PCB</dd></div>
         </dl>
+        <div class="photos">
+          <figure class="wide">
+            <video src="images/parking-demo.mp4" poster="images/parking-demo.webp" width="960" height="540" controls muted loop playsinline preload="none" aria-label="Ten-second clip of the warning light changing from green to yellow to red"></video>
+            <figcaption>Green, yellow, then red as my hand gets closer to the sensor. The clip has no sound.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/parking-yellow.webp"><img src="images/parking-yellow.webp" width="1400" height="1045" loading="lazy" alt="LED matrix glowing yellow inside a clear case in a dark room"></a>
+            <figcaption>Yellow means slow down.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/parking-red.webp"><img src="images/parking-red.webp" width="1400" height="1045" loading="lazy" alt="LED matrix and a separate LED glowing red inside the same case"></a>
+            <figcaption>Red means stop. The LED on my circuit board lights up too.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/parking-pcb-front.webp"><img src="images/parking-pcb-front.webp" width="1400" height="1400" loading="lazy" alt="Yellow circuit board with copper traces, two resistors, a transistor, a red LED and the name Shaquain Hazell"></a>
+            <figcaption>The front of the circuit board I designed.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/parking-pcb-back.webp"><img src="images/parking-pcb-back.webp" width="1400" height="1400" loading="lazy" alt="Back of the circuit board showing solder joints and a black Raspberry Pi connector"></a>
+            <figcaption>The back, with the connector that plugs into the Raspberry Pi.</figcaption>
+          </figure>
+        </div>
       </article>
       <article class="project" id="skidster">
         <div class="prose">
           <h3>Electric Skidster</h3>
-          <p class="lead">Vehicle control software for a microcontroller that has to do several things at once.</p>
-          <p>A joystick drives the motor and steering and the board also runs an OLED screen, lights, a buzzer and a hazard switch. The work is split into FreeRTOS tasks that share data through queues and semaphores.</p>
-          <p>The autopilot saves a drive and replays it.</p>
+          <p class="lead">Control software for a small electric vehicle, running on a benchtop model.</p>
+          <p>A joystick steers a servo and sets the speed of a motor. A small screen shows speed, temperature and battery charge, and two lights work as turn signals and hazards. It all runs as ten FreeRTOS tasks that share data through queues and semaphores.</p>
+          <p>The autopilot records the joystick ten times a second for up to 100 seconds, then replays the drive on its own. Pressing the hazard switch cancels it.</p>
+          <p>The battery is simulated. Driving uses it up, and the motor stops when it runs out.</p>
         </div>
         <dl class="facts">
           <div><dt>Type</dt><dd>Real-time systems course, 2026</dd></div>
           <div><dt>Software</dt><dd>Arduino C++, FreeRTOS</dd></div>
           <div><dt>Hardware</dt><dd>Cytron Maker Pi RP2040, DC motor, servo, OLED</dd></div>
         </dl>
-      </article>
-      <article class="project" id="doorway">
-        <div class="prose">
-          <h3>Smart Doorway Visitor Counter</h3>
-          <p class="lead">A prototype that counts people through a doorway and takes a photo of each visitor.</p>
-          <p>Separate thresholds for detecting and releasing mean one person standing in the doorway is counted once. Every visit is written to a CSV log.</p>
+        <div class="photos">
+          <figure class="wide">
+            <a href="images/skidster-board.webp"><img src="images/skidster-board.webp" width="720" height="775" loading="lazy" alt="Purple controller board wired to a joystick, a small screen and a blue servo on a clear base"></a>
+            <figcaption>The controller board, with the joystick, screen and steering servo below it.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/skidster-screen.webp"><img src="images/skidster-screen.webp" width="520" height="390" loading="lazy" alt="Small screen showing temperature, pressure and humidity readings above a blue servo"></a>
+            <figcaption>The screen during a hardware test.</figcaption>
+          </figure>
         </div>
-        <dl class="facts">
-          <div><dt>Type</dt><dd>Prototype</dd></div>
-          <div><dt>Software</dt><dd>Python</dd></div>
-          <div><dt>Hardware</dt><dd>Raspberry Pi, VL53L4CD, USB camera</dd></div>
-        </dl>
-      </article>
-      <article class="project" id="network">
-        <div class="prose">
-          <h3>Network programming in C</h3>
-          <p class="lead">Client and server programs that talk over TCP and UDP on Linux.</p>
-          <p>Covers socket communication, service-name lookup and running a service through systemd sockets.</p>
-        </div>
-        <dl class="facts">
-          <div><dt>Type</dt><dd>Coursework</dd></div>
-          <div><dt>Software</dt><dd>C, Linux, systemd</dd></div>
-        </dl>
       </article>
       <article class="project" id="ai-study">
         <div class="prose">
           <h3>How AI is changing IT jobs</h3>
-          <p class="lead">An independent study on what AI means for people working in IT.</p>
-          <p>I surveyed and spoke with people in the field, read recent research and presented the results to Humber faculty and students.</p>
+          <p class="lead">An independent study on what AI means for people starting out in IT support.</p>
+          <p>I read recent research, then interviewed four people about how they use AI at work: a technology professional, an IT and security analyst, an HR systems specialist and an assistant bank manager.</p>
+          <p>Their answers matched the research. AI is taking over routine jobs such as password resets and looking up answers for customers. One onboarding step that used to take days of emails now takes a few minutes. People are still needed when a problem is complicated or calls for judgment.</p>
+          <p>Their advice to students was to learn Python, machine learning and cloud platforms. I presented the results to Humber faculty and students.</p>
         </div>
         <dl class="facts">
           <div><dt>Type</dt><dd>Independent study, Feb to Apr 2025</dd></div>
+          <div><dt>Interviews</dt><dd>4 people in technology, IT security, HR and banking</dd></div>
         </dl>
+      </article>
+    </section>
+    <section>
+      <h2>Lab work</h2>
+      <p class="prose">Smaller pieces from my courses at Humber.</p>
+      <article class="project" id="digital-logic">
+        <div class="prose">
+          <h3>Digital logic circuits</h3>
+          <p class="lead">Adders and an encoder, wired on a breadboard from basic logic chips.</p>
+          <p>In one lab I designed a circuit that turns on when at least two of three coins land on heads. My first version needed 14 gates. Boolean algebra brought it down to 4.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Type</dt><dd>Digital Fundamentals labs</dd></div>
+          <div><dt>Hardware</dt><dd>74LS series logic chips</dd></div>
+        </dl>
+        <div class="photos">
+          <figure>
+            <a href="images/logic-half-adder.webp"><img src="images/logic-half-adder.webp" width="1400" height="616" loading="lazy" alt="Breadboard with two logic chips, a switch board and one lit LED"></a>
+            <figcaption>Half adder, made from XOR and AND gates.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/logic-full-adder.webp"><img src="images/logic-full-adder.webp" width="1400" height="723" loading="lazy" alt="Breadboard with five logic chips joined by red and black wires"></a>
+            <figcaption>Full adder, which also handles a carry from the previous digit.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/logic-4bit-adder.webp"><img src="images/logic-4bit-adder.webp" width="1400" height="956" loading="lazy" alt="Breadboard with one chip and many coloured wires running to a switch and LED board"></a>
+            <figcaption>4-bit binary adder.</figcaption>
+          </figure>
+          <figure>
+            <a href="images/logic-encoder.webp"><img src="images/logic-encoder.webp" width="1400" height="571" loading="lazy" alt="Breadboard with bundles of red, yellow and black wires and lit LEDs"></a>
+            <figcaption>Encoder that turns a digit from 1 to 7 into binary.</figcaption>
+          </figure>
+        </div>
+      </article>
+      <article class="project" id="sensor-board">
+        <div class="prose">
+          <h3>Raspberry Pi sensor board</h3>
+          <p class="lead">A circuit board that sits on a Raspberry Pi and supplies power to its sensors.</p>
+          <p>I designed it in KiCad and soldered the parts.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Type</dt><dd>Hardware prototype</dd></div>
+          <div><dt>Software</dt><dd>KiCad</dd></div>
+        </dl>
+        <div class="photos">
+          <figure>
+            <a href="images/sensor-board.webp"><img src="images/sensor-board.webp" width="1400" height="1265" loading="lazy" alt="Hand holding a circuit board labelled Group2 with a white connector and two resistors"></a>
+            <figcaption>The board partway through soldering.</figcaption>
+          </figure>
+        </div>
       </article>
     </section>
     <section>
